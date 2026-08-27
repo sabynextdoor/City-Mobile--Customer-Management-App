@@ -49,15 +49,18 @@ Running a mobile shop from notebooks and loose chits loses money. **City Mobile*
 
 ## 📸 Screenshots
 
-> _Screenshots coming soon._ Place your app screenshots in [`screenshots/`](screenshots/) and reference them here to showcase the premium UI.
+> *Conceptual mockups of the premium UI. Replace with real device captures for maximum impact.*
 
-```
-screenshots/
-├── splash.png
-├── dashboard.png
-├── repair-detail.png
-└── reports.png
-```
+<div align="center">
+
+| | |
+|---|---|
+| <img src="screenshots/splash.png" width="220" alt="Splash"> | <img src="screenshots/dashboard.png" width="220" alt="Dashboard"> |
+| **Splash / logo animation** | **Dashboard with stats, alerts & quick actions** |
+| <img src="screenshots/repair-detail.png" width="220" alt="Repair detail"> | <img src="screenshots/reports.png" width="220" alt="Reports"> |
+| **Repair detail + payment sheet** | **Reports & exports** |
+
+</div>
 
 ---
 
