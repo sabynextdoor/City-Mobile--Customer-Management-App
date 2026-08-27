@@ -1,0 +1,93 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model ShopSettings {
+  id                    String    @id @default("1")
+  shopName              String    @default("CITY MOBILE")
+  ownerName             String    @default("")
+  phoneNumber           String    @default("")
+  address               String    @default("")
+  email                 String    @default("")
+  upiId                 String    @default("")
+  gstin                 String    @default("")
+  invoiceFooterMessage  String    @default("Thank you for your business.")
+  termsAndConditions    String    @default("Warranty covers replaced parts for 30 days. Physical damage not covered.")
+  updatedAt             DateTime  @updatedAt
+}
+
+model Customer {
+  id             String        @id @default(uuid())
+  customerId     String        @unique
+  name           String
+  phone          String
+  alternatePhone String        @default("")
+  address        String        @default("")
+  notes          String        @default("")
+  createdAt      DateTime      @default(now())
+  updatedAt      DateTime      @updatedAt
+  repairs        RepairOrder[]
+}
+
+model RepairOrder {
+  id                  String              @id @default(uuid())
+  orderNumber         String              @unique
+  customerId          String
+  customer            Customer            @relation(fields: [customerId], references: [id])
+  serviceUsed         String
+  serviceDescription  String              @default("")
+  deviceModel         String              @default("")
+  dateTaken           DateTime            @default(now())
+  dateDelivered       DateTime?
+  paymentAmount       Float               @default(0)
+  paymentStatus       String              @default("Pending")
+  paymentMethod       String              @default("Cash")
+  status              String              @default("Received")
+  notes               String              @default("")
+  createdAt           DateTime            @default(now())
+  updatedAt           DateTime            @updatedAt
+  payments            Payment[]
+  history             StatusHistory[]
+}
+
+model Payment {
+  id            String      @id @default(uuid())
+  repairId      String
+  repair        RepairOrder @relation(fields: [repairId], references: [id])
+  amount        Float
+  method        String      @default("Cash")
+  note          String      @default("")
+  paidAt        DateTime    @default(now())
+}
+
+model StatusHistory {
+  id             String       @id @default(uuid())
+  repairId       String
+  repair         RepairOrder  @relation(fields: [repairId], references: [id])
+  fromStatus     String?
+  toStatus       String
+  note           String       @default("")
+  changedAt      DateTime     @default(now())
+}
+
+model RechargeTransaction {
+  id             String   @id @default(uuid())
+  customerName   String
+  customerPhone  String
+  provider       String   @default("Jio")
+  type           String   @default("Prepaid")
+  planName       String   @default("")
+  amount         Float    @default(0)
+  validity       String   @default("")
+  transactionId  String   @default("")
+  status         String   @default("Success")
+  notes          String   @default("")
+  dateTaken      DateTime @default(now())
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+}

@@ -1,0 +1,59 @@
+# ── OS / editor ──────────────────────────────
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+*.iml
+.aider*
+*.chat.history.md
+*.input.history
+
+# ── Flutter / Dart ───────────────────────────
+flutter_app/.dart_tool/
+flutter_app/build/
+flutter_app/.flutter-plugins
+flutter_app/.flutter-plugins-dependencies
+flutter_app/.packages
+flutter_app/.pub-cache/
+flutter_app/.pub/
+flutter_app/*.iml
+flutter_app/.metadata
+
+# ── Android ──────────────────────────────────
+flutter_app/android/.gradle/
+flutter_app/android/local.properties
+flutter_app/android/.idea/
+flutter_app/android/**/*.jks
+flutter_app/android/**/*.keystore
+flutter_app/android/captures/
+*.apk
+*.aab
+*.apk.*
+!flutter_app/app-release.apk
+
+# ── Node / backend ───────────────────────────
+node_modules/
+server/node_modules/
+backend/node_modules/
+web/node_modules/
+**/node_modules/
+server/.env
+backend/.env
+web/.env
+*.env.local
+dist/
+*.log
+npm-debug.log*
+
+# ── Local runtime data (not for VCS) ─────────
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+database/
+*.bak
+
+# ── Misc ─────────────────────────────────────
+*.log
+.DS_Store
