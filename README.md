@@ -19,7 +19,7 @@ A single-owner, ₹2 Crore-grade mobile repair &amp; recharge business manager b
 ---
 
 <p align="center">
-  <img width="1568" height="1003" alt="Image" src="https://github.com/user-attachments/assets/aee58534-4874-421b-b578-2dbb8ae63ba3" />
+  <img width="1568" height="1003" alt="Image" src="https://github.com/user-attachments/assets/ce90dd81-b335-4cfa-a520-982ed6a9fbe7" />
 </p>
 
 ---
