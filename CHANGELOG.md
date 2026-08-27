@@ -51,5 +51,5 @@ Initial commercial release.
 ---
 
 [Unreleased]: https://github.com/sabynextdoor/City-Mobile--Customer-Management-App
-[1.0.0]: https://github.com/sabynextdoor/City-Mobile--Customer-Management-App
+[1.0.0]: https://github.com/sabynextdoor/City-Mobile--Customer-Management-App/releases/tag/v1.0.0
 [0.9.0]: https://github.com/sabynextdoor/City-Mobile--Customer-Management-App

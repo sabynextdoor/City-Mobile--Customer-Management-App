@@ -7,6 +7,8 @@
 A single-owner, ₹2 Crore-grade mobile repair &amp; recharge business manager built with **Flutter (Android)**. Track customers, repair orders, device records, repair status, payments, pending balances, service history, recharge transactions, and generate rich reports &amp; exports — all fully offline-first, with an optional cloud backend.
 
 [![Flutter](https://img.shields.io/badge/Flutter-3.32.7-02569B?logo=flutter&logoColor=white)](https://flutter.dev)
+[![Release](https://img.shields.io/github/v/release/sabynextdoor/City-Mobile--Customer-Management-App?color=14B8A6&label=release)](https://github.com/sabynextdoor/City-Mobile--Customer-Management-App/releases)
+[![Downloads](https://img.shields.io/github/downloads/sabynextdoor/City-Mobile--Customer-Management-App/total?color=4F46E5)](https://github.com/sabynextdoor/City-Mobile--Customer-Management-App/releases)
 [![Dart](https://img.shields.io/badge/Dart-3.8-0175C2?logo=dart&logoColor=white)](https://dart.dev)
 [![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white)](https://www.android.com)
 [![License](https://img.shields.io/badge/License-Proprietary-4F46E5)](#license)
@@ -37,19 +39,22 @@ Running a mobile shop from notebooks and loose chits loses money. **City Mobile*
 
 ## 🚀 Download & Install
 
-> **Android APK** — side-load on any device running Android 7.0+.
+> **Android APK / AAB** — side-load on any device running Android 7.0+.
 
-| Channel | Version | Size | Download |
+| Package | Version | Size | Download |
 |---------|---------|------|----------|
-| **Release** (recommended) | 1.0.0 | ~23 MB | [**⬇️ app-release.apk**](flutter_app/build/app/outputs/flutter-apk/app-release.apk) |
+| **APK** (direct install) | 1.0.0 | ~24 MB | [**⬇️ app-release.apk**](https://github.com/sabynextdoor/City-Mobile--Customer-Management-App/releases/latest/download/app-release.apk) |
+| **AAB** (Play Store bundle) | 1.0.0 | ~41 MB | [**⬇️ app-release.aab**](https://github.com/sabynextdoor/City-Mobile--Customer-Management-App/releases/latest/download/app-release.aab) |
+
+📦 See [**Releases**](https://github.com/sabynextdoor/City-Mobile--Customer-Management-App/releases) for all versions & changelogs.
 
 **Install steps**
-1. Tap the **app-release.apk** link above (or press <kbd>Download</kbd> in the repo file viewer).
+1. Tap the **app-release.apk** link above.
 2. Open the downloaded `.apk` on your phone.
 3. If prompted, allow **"Install unknown apps"** for your file browser.
 4. Launch **City Mobile**. *(Play Protect may warn about an unsigned/unpublished app — tap "Install anyway".)*
 
-> For a Play-Store-grade, fully-signed build ready for mass distribution, see [DISTRIBUTION.md](DISTRIBUTION.md).
+> For a Play-Store-grade, fully-signed build for mass distribution, see [DISTRIBUTION.md](DISTRIBUTION.md).
 
 ---
 
