@@ -60,7 +60,7 @@ Running a mobile shop from notebooks and loose chits loses money. **City Mobile*
 
 ## 📸 Screenshots
 
-> *Conceptual mockups of the premium UI. Replace with real device captures for maximum impact.*
+
 
 <div align="center">
 
