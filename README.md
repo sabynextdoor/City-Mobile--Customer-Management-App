@@ -20,6 +20,7 @@ A single-owner, ₹2 Crore-grade mobile repair &amp; recharge business manager b
 
 <p align="center">
   <img src="screenshots/hero.png" alt="City Mobile — Premium Mobile Shop Manager">
+  <img width="1568" height="1003" alt="Image" src="https://github.com/user-attachments/assets/aee58534-4874-421b-b578-2dbb8ae63ba3" />
 </p>
 
 ---
