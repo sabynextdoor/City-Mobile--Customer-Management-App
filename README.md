@@ -1,97 +1,178 @@
-# CITY MOBILE — Premium Mobile Shop Manager
+<div align="center">
 
-A single-owner, ₹2 Crore-grade mobile repair & recharge business manager built with **Flutter (Android)** and an optional **Node.js + Express + PostgreSQL** backend.
+# City Mobile
 
-## Features
+### Premium Mobile Shop Manager — Repair · Payment · Recharge · Analytics
 
-- **Premium branded UI** — Deep Indigo → Violet gradient, Material 3, Manrope + Inter fonts, light/dark themes, animated splash, 60–120 FPS smooth motion, symbol-only "Pulse Skyline" logo (no letters/CM monogram), custom launcher icon
-- **First-run onboarding** — guided shop profile setup
-- **Customers** — add/edit/delete, search, per-customer stats (repairs, revenue, outstanding)
-- **Repair orders** — new service, status workflow, repair codes `CM-YYYY-XXXXX`, status timeline, device records, service history
-- **Payments** — add-payment bottom sheet with balance preview, partial/paid tracking, balance = cost − paid
-- **Recharge** — providers (Jio/Airtel/Vi/BSNL/Other), types (Prepaid/Postpaid/Data/Talktime/Subscription), status (Success/Pending/Failed/Refunded), transactions & revenue
-- **Dashboard** — live stat grid, pending-balance + ready-for-pickup alerts, quick actions (Repair / Customer / Recharge), recent repairs
-- **Global Search** — debounced search across customers, repairs, and recharges
-- **Reports & Analytics** — monthly/yearly revenue, outstanding, export
-- **Exports** — CSV, JSON, PDF invoice, PDF business summary report, share via system sheet
-- **Offline-first** — local SQLite (v4 schema) as primary store
-- **Optional cloud backend** — sync-ready REST API
+A single-owner, ₹2 Crore-grade mobile repair &amp; recharge business manager built with **Flutter (Android)**. Track customers, repair orders, device records, repair status, payments, pending balances, service history, recharge transactions, and generate rich reports &amp; exports — all fully offline-first, with an optional cloud backend.
 
-## Stack
+[![Flutter](https://img.shields.io/badge/Flutter-3.32.7-02569B?logo=flutter&logoColor=white)](https://flutter.dev)
+[![Dart](https://img.shields.io/badge/Dart-3.8-0175C2?logo=dart&logoColor=white)](https://dart.dev)
+[![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white)](https://www.android.com)
+[![License](https://img.shields.io/badge/License-Proprietary-4F46E5)](#license)
+[![PRs](https://img.shields.io/badge/PRs-welcome-14B8A6)](#contributing)
+
+[**⬇️ Download APK**](#-download--install) · [**Features**](#-features) · [**Screenshots**](#-screenshots) · [**Getting Started**](#-getting-started) · [**Documentation**](#-documentation) · [**License**](#license)
+
+---
+
+</div>
+
+## ✨ Why City Mobile?
+
+Running a mobile shop from notebooks and loose chits loses money. **City Mobile** gives you a single source of truth — a premium, beautifully-animated Android app that tracks every customer, every repair, and every rupee, so nothing slips through the cracks.
+
+- **₹2 Crore-grade** — designed for serious, high-volume shops scaling up
+- **Offline-first** — works anywhere, no internet needed
+- **Premium branding** — custom symbol-only "Pulse Skyline" logo, deep indigo → violet gradient, Manrope + Inter typography, buttery 60–120 FPS motion
+- **Your data, your rules** — full ownership, local SQLite store, optional self-hosted sync
+
+---
+
+## 🚀 Download & Install
+
+> **Android APK** — side-load on any device running Android 7.0+.
+
+| Channel | Version | Size | Download |
+|---------|---------|------|----------|
+| **Release** (recommended) | 1.0.0 | ~23 MB | [**⬇️ app-release.apk**](flutter_app/build/app/outputs/flutter-apk/app-release.apk) |
+
+**Install steps**
+1. Tap the **app-release.apk** link above (or press <kbd>Download</kbd> in the repo file viewer).
+2. Open the downloaded `.apk` on your phone.
+3. If prompted, allow **"Install unknown apps"** for your file browser.
+4. Launch **City Mobile**. *(Play Protect may warn about an unsigned/unpublished app — tap "Install anyway".)*
+
+> For a Play-Store-grade, fully-signed build ready for mass distribution, see [DISTRIBUTION.md](DISTRIBUTION.md).
+
+---
+
+## 📸 Screenshots
+
+> _Screenshots coming soon._ Place your app screenshots in [`screenshots/`](screenshots/) and reference them here to showcase the premium UI.
+
+```
+screenshots/
+├── splash.png
+├── dashboard.png
+├── repair-detail.png
+└── reports.png
+```
+
+---
+
+## 🧩 Features
+
+**Business Management**
+- **Onboarding** — guided first-run shop profile setup
+- **Customers** — add / edit / delete, search, per-customer stats (repairs, revenue, outstanding)
+
+**Repairs & Service**
+- **Repair orders** — device records, service history, repair codes `CM-YYYY-XXXXX`
+- **Status workflow** — Received → Diagnosing → Waiting for Parts → Repairing → Testing → Ready for Pickup → Delivered (→ Cancelled)
+- **Delays** — past expected date + not delivered = flagged delayed
+
+**Money**
+- **Payments** — add-payment bottom sheet with before/after balance preview, Cash/UPI/Card/Bank Transfer/Credit, partial & paid tracking
+- **Balance engine** — balance = total cost − total paid; pending balance warns on dashboard & detail
+
+**Recharge**
+- **Providers** — Jio / Airtel / Vi / BSNL / Other
+- **Types** — Prepaid / Postpaid / Data / Talktime / Subscription
+- **Status** — Success / Pending / Failed / Refunded, with transactions & revenue
+
+**Dashboard & Insight**
+- Live stat grid (customers, active repairs, completed, revenue)
+- Pending-payments & ready-for-pickup alerts
+- Quick actions — Repair / Customer / Recharge
+- **Global Search** — debounced across customers, repairs, and recharges
+
+**Reports & Exports**
+- Monthly / yearly revenue and outstanding analytics
+- CSV / JSON exports + PDF invoice & business summary report
+- Share via system sheet
+
+**Premium Experience**
+- Custom "Pulse Skyline" symbol-only logo & launcher icon
+- Splash animation, staggered list entrances, press micro-interactions, count-up stats
+- Deep Indigo (#4F46E5) → Violet (#7C3AED) gradient, Teal (#14B8A6) accents
+- Light & dark themes, Manrope + Inter typography with tabular figures
+
+---
+
+## 🛠 Tech Stack
 
 | Layer | Tech |
 |-------|------|
-| Mobile | Flutter 3.32.7, Dart ^3.8.1, Material 3, Provider |
-| Local DB | SQLite (sqflite) |
-| PDF | pdf + printing |
-| Share | share_plus |
-| Backend | Node.js, Express, Prisma, PostgreSQL, Zod |
+| **Mobile** | Flutter 3.32.7 · Dart ^3.8.1 · Material 3 · Provider |
+| **Local DB** | SQLite (sqflite) — schema **v4** |
+| **PDF / Share** | pdf + printing · share_plus |
+| **Fonts** | google_fonts |
+| **Backend (optional)** | Node.js · Express · Prisma · PostgreSQL · Zod |
 
-## Project structure
+---
+
+## 📋 Project Structure
 
 ```
 citymobile/
 ├── flutter_app/            # Flutter Android app (primary)
 │   ├── lib/
 │   │   ├── main.dart
-│   │   ├── brand/           # city_mark_painter, city_badge (symbol-only logo)
-│   │   ├── motion/          # motion (easing), premium_widgets (PressableScale, ButtonSpinner, SuccessCheck, StaggerIn)
-│   │   ├── models/          # customer, service_record, recharge, shop_settings
-│   │   ├── providers/       # app_provider.dart (state)
-│   │   ├── services/        # database_service, pdf_service, export_service
-│   │   ├── screens/         # splash, onboarding, home, dashboard, customers,
-│   │   │                   #   customer_detail, service_records, service_detail,
-│   │   │                   #   new_service, recharge, reports, search, settings
-│   │   ├── theme/           # app_colors, app_theme
-│   │   ├── utils/           # formatters
-│   │   └── widgets/         # status_chip, stat_card, empty_state, skeleton_loader, premium_states
-│   └── build/app/outputs/flutter-apk/app-release.apk
-└── server/                 # optional backend
-    ├── prisma/             # schema.prisma, seed.js
-    └── src/                # controllers, routes, services, middleware, utils
+│   │   ├── brand/          # city_mark_painter, city_badge (symbol-only logo)
+│   │   ├── motion/         # easing + premium widgets (PressableScale, ButtonSpinner, SuccessCheck, StaggerIn)
+│   │   ├── models/         # customer, service_record, recharge, shop_settings
+│   │   ├── providers/      # app_provider.dart (state)
+│   │   ├── services/       # database_service, pdf_service, export_service
+│   │   ├── screens/        # splash, onboarding, home, dashboard, customers, customer_detail,
+│   │   │                   #   service_records, service_detail, new_service, recharge, reports, search, settings
+│   │   ├── theme/          # app_colors, app_theme
+│   │   ├── utils/          # formatters
+│   │   └── widgets/        # status_chip, stat_card, empty_state, skeleton_loader, premium_states
+│   └── build/app/outputs/flutter-apk/app-release.apk  # prebuilt release APK
+├── server/                 # optional Node.js + PostgreSQL backend
+│   ├── prisma/             # schema.prisma, seed.js
+│   └── src/                # controllers, routes, services, middleware, utils
+├── CHANGELOG.md            # version history
+└── LICENSE                 # proprietary license
 ```
 
-## Requirements (for building the app)
+---
 
-- **Flutter SDK** (tested on 3.32.7 / Dart 3.8) — follow the [install guide](https://docs.flutter.dev/get-started/install)
-- **JDK 17** (Android toolchain)
-- **Android Studio** (or Android SDK command-line tools) with an Android SDK installed
-- An Android device (or emulator) — or no device if you only want to build the APK
+## 🏁 Getting Started
 
-## Cloning
+### Requirements
+
+- **Flutter SDK** (3.32.x) — [install guide](https://docs.flutter.dev/get-started/install)
+- **JDK 17** + **Android Studio** (Android SDK)
+- An Android device / emulator (or none, to just build an APK)
+
+### Clone & build
 
 ```bash
 git clone https://github.com/sabynextdoor/City-Mobile--Customer-Management-App.git
 cd City-Mobile--Customer-Management-App/flutter_app
-```
 
-## Build the release APK
-
-```bash
 flutter pub get
 flutter build apk --release
 ```
 
-Output APK:
+Output: `flutter_app/build/app/outputs/flutter-apk/app-release.apk`
 
-```
-flutter_app/build/app/outputs/flutter-apk/app-release.apk
-```
+> **Tip:** the AGP 8.1.4 deprecation warning is non-fatal. If your Flutter version rejects the Gradle plugin, add `--android-skip-build-dependency-validation`.
 
-Transfer that `.apk` to your Android phone and open it to install. Because the release build uses a debug/auto key, enable **"Install unknown apps"** for your file browser (and dismiss the Play Protect warning) if prompted.
-
-> Tip: the AGP 8.1.4 deprecation warning is non-fatal. If your Flutter version objects to the Gradle plugin, build with `flutter build apk --release --android-skip-build-dependency-validation`.
-
-## Run on an emulator or connected device
+### Run on a device / emulator
 
 ```bash
 flutter pub get
 flutter run
 ```
 
-## Running the backend (optional)
+---
 
-Requires PostgreSQL. The Flutter app works fully offline with SQLite; the backend is provided for cloud sync/analytics.
+## ☁️ Optional Backend
+
+The app is fully offline with SQLite. The backend adds cloud sync / analytics.
 
 ```bash
 cd server
@@ -101,47 +182,69 @@ npm run setup               # prisma generate + migrate + seed
 npm run dev                 # http://localhost:4000
 ```
 
-### API endpoints
-
-Generic response envelope: `{ success, message, data }` / `{ success, message, errors }`
+**Core API** (envelope `{ success, message, data / errors }`)
 
 | Method | Endpoint | Description |
 |--------|----------|-------------|
 | GET | `/api/health` | health check |
 | GET/PUT | `/api/settings` | shop settings |
-| GET/POST | `/api/customers` | list/create customers |
-| GET/PUT/DELETE | `/api/customers/:id` | customer CRUD |
-| GET | `/api/customers/:id/repairs` | customer repairs |
-| GET | `/api/customers/:id/payments` | customer payments |
-| GET | `/api/customers/:id/recharges` | customer recharges |
-| GET/POST | `/api/repairs` | list/create repairs |
-| GET | `/api/repairs/:id` | repair detail (+payments, history, customer) |
-| GET | `/api/repairs/:id/history` | status history |
-| GET | `/api/repairs/:id/payments` | repair payments |
-| PATCH | `/api/repairs/:id/status` | update repair status (audits history) |
-| DELETE | `/api/repairs/:id` | delete repair |
-| GET/POST | `/api/payments` | list/record payments |
-| GET/POST | `/api/recharges` | list/create recharges |
-| PUT/DELETE | `/api/recharges/:id` | recharge update/delete |
-| GET | `/api/search?q=` | global search (customers/repairs/recharges) |
-| GET | `/api/dashboard/summary` | live business summary |
-| GET | `/api/export/full-backup.json` | full data backup |
-| GET | `/api/export/customers/repairs/payments/recharges.json` | per-domain exports |
+| GET/POST | `/api/customers` · `/api/customers/:id` (PUT/DELETE) | customer CRUD |
+| GET | `/api/customers/:id/{repairs,payments,recharges}` | customer sub-resources |
+| GET/POST/PATCH/DELETE | `/api/repairs…` | repairs + status history |
+| GET/POST/PUT/DELETE | `/api/payments…` · `/api/recharges…` | money & recharge |
+| GET | `/api/search?q=` | global search |
+| GET | `/api/dashboard/summary` | business summary |
+| GET | `/api/export/…` | JSON backups & per-domain exports |
 
-### Database schema
+**Database**: `customers`, `repair_orders`, `payments`, `recharge_transactions`, `repair_status_history`, `shop_settings` — see [`server/prisma/schema.prisma`](server/prisma/schema.prisma).
 
-`customers`, `repair_orders`, `payments`, `recharge_transactions`, `repair_status_history`, `shop_settings` — see `server/prisma/schema.prisma`.
+---
 
-## Business rules
+## 📖 Documentation
 
-- Balance = total cost − total paid
-- Status workflow: Received → Diagnosing → Waiting for Parts → Repairing → Testing → Ready for Pickup → Delivered (→ Cancelled)
-- Delivered sets `is_delivered` + delivered date; past expected date + not delivered = delayed
-- Pending balance shows a warning on dashboard and repair detail
+- [**CHANGELOG.md**](CHANGELOG.md) — version history & changelog
+- [**DISTRIBUTION.md**](DISTRIBUTION.md) — signed / Play-Store distribution guide
+- [**LICENSE**](LICENSE) — usage terms
 
-## Troubleshooting
+---
 
-- **Build fails on AGP validation** → use `--android-skip-build-dependency-validation`
-- **No JDK found** → set `JAVA_HOME` to `C:\Users\LENOVO\jdk-17.0.2`
-- **Database reset** → Settings → Delete All Data (clears customers, repairs, recharges)
-- **First run shows onboarding** → it auto-launches until owner name + phone are saved
+## 💡 Business Rules
+
+- **Balance** = total cost − total paid; pending balance warns
+- **Status chain**: Received → Diagnosing → Waiting for Parts → Repairing → Testing → Ready for Pickup → Delivered (→ Cancelled)
+- **Delivered** sets delivery date; past expected date + not delivered = **delayed**
+
+---
+
+## 🧰 Troubleshooting
+
+| Problem | Fix |
+|---------|-----|
+| AGP validation fails on build | `flutter build apk --release --android-skip-build-dependency-validation` |
+| JDK not found | Set `JAVA_HOME` to JDK 17 |
+| Reset all data | Settings → **Delete All Data** |
+| First-run onboarding loops | Ensure owner name + phone are saved |
+
+---
+
+## 🤝 Contributing
+
+PRs, issues, and feature requests are welcome. Before submitting:
+
+- Open an **issue** for new features / bugs first
+- Keep the premium visual standard (see brand palette above)
+- Follow the existing code conventions & run `flutter analyze` before pushing
+
+---
+
+## ⚖️ License
+
+**City Mobile** is proprietary commercial software. All rights reserved © 2026 **Saby** — see the [LICENSE](LICENSE) file for terms. This is **not** open source; redistribution, resale, or reverse engineering is prohibited without written permission.
+
+---
+
+<div align="center">
+
+Made with 💜 — **City Mobile** · A premium product by **Saby**
+
+</div>
