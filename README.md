@@ -16,6 +16,12 @@ A single-owner, ₹2 Crore-grade mobile repair &amp; recharge business manager b
 
 ---
 
+<p align="center">
+  <img src="screenshots/hero.png" alt="City Mobile — Premium Mobile Shop Manager">
+</p>
+
+---
+
 </div>
 
 ## ✨ Why City Mobile?
@@ -53,12 +59,14 @@ Running a mobile shop from notebooks and loose chits loses money. **City Mobile*
 
 <div align="center">
 
-| | |
-|---|---|
-| <img src="screenshots/splash.png" width="220" alt="Splash"> | <img src="screenshots/dashboard.png" width="220" alt="Dashboard"> |
-| **Splash / logo animation** | **Dashboard with stats, alerts & quick actions** |
-| <img src="screenshots/repair-detail.png" width="220" alt="Repair detail"> | <img src="screenshots/reports.png" width="220" alt="Reports"> |
-| **Repair detail + payment sheet** | **Reports & exports** |
+| | | |
+|---|---|---|
+| <img src="screenshots/splash.png" width="200" alt="Splash"> | <img src="screenshots/onboarding.png" width="200" alt="Onboarding"> | <img src="screenshots/dashboard.png" width="200" alt="Dashboard"> |
+| **Splash** | **Onboarding** | **Dashboard** |
+| <img src="screenshots/customers.png" width="200" alt="Customers"> | <img src="screenshots/search.png" width="200" alt="Search"> | <img src="screenshots/repair-detail.png" width="200" alt="Repair detail"> |
+| **Customers** | **Global Search** | **Repair Detail** |
+| <img src="screenshots/recharge.png" width="200" alt="Recharge"> | <img src="screenshots/reports.png" width="200" alt="Reports"> | <img src="screenshots/settings.png" width="200" alt="Settings"> |
+| **Recharge** | **Reports & Analytics** | **Settings** |
 
 </div>
 
