@@ -51,26 +51,41 @@ citymobile/
     └── src/                # controllers, routes, services, middleware, utils
 ```
 
-## Running the Flutter app
+## Requirements (for building the app)
 
-### Build APK (Windows PowerShell)
+- **Flutter SDK** (tested on 3.32.7 / Dart 3.8) — follow the [install guide](https://docs.flutter.dev/get-started/install)
+- **JDK 17** (Android toolchain)
+- **Android Studio** (or Android SDK command-line tools) with an Android SDK installed
+- An Android device (or emulator) — or no device if you only want to build the APK
 
-```powershell
-$env:JAVA_HOME="C:\Users\LENOVO\jdk-17.0.2"
-$env:FLUTTER_ROOT="C:\Users\LENOVO\flutter"
-$env:PATH="C:\Users\LENOVO\flutter\bin;C:\Users\LENOVO\android-sdk\cmdline-tools\latest\bin;C:\Users\LENOVO\android-sdk\platform-tools;$env:PATH"
-cd flutter_app
-flutter pub get
-flutter build apk --release --android-skip-build-dependency-validation
+## Cloning
+
+```bash
+git clone https://github.com/sabynextdoor/City-Mobile--Customer-Management-App.git
+cd City-Mobile--Customer-Management-App/flutter_app
 ```
 
-Output APK: `flutter_app\build\app\outputs\flutter-apk\app-release.apk`
+## Build the release APK
 
-> Note: The AGP 8.1.4 deprecation warning is non-fatal; the `--android-skip-build-dependency-validation` flag bypasses it.
+```bash
+flutter pub get
+flutter build apk --release
+```
 
-### Run on emulator/device
+Output APK:
 
-```powershell
+```
+flutter_app/build/app/outputs/flutter-apk/app-release.apk
+```
+
+Transfer that `.apk` to your Android phone and open it to install. Because the release build uses a debug/auto key, enable **"Install unknown apps"** for your file browser (and dismiss the Play Protect warning) if prompted.
+
+> Tip: the AGP 8.1.4 deprecation warning is non-fatal. If your Flutter version objects to the Gradle plugin, build with `flutter build apk --release --android-skip-build-dependency-validation`.
+
+## Run on an emulator or connected device
+
+```bash
+flutter pub get
 flutter run
 ```
 
